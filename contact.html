@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta property="og:site_name" content="Nithi">
+<meta property="og:title" content="Contact">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Nithi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact">
+<meta name="twitter:description" content="Nithi">
+<meta name="description" content="Nithi">
+<meta name="request-id" content="6dd42112-db79-4871-a6b1-8c406349d887-1797071989">
+<title>Contact
+ – Nithish Kumar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.min.css">
+<style>
+  @font-face {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://fonts.shopifycdn.com/montserrat/montserrat_n4.81949fa0ac9fd2021e16436151e8eaa539321637.woff2") format("woff2"),
+       url("https://fonts.shopifycdn.com/montserrat/montserrat_n4.a6c632ca7b62da89c3594789ba828388aac693fe.woff") format("woff");
+}
+
+@font-face {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://fonts.shopifycdn.com/montserrat/montserrat_n5.07ef3781d9c78c8b93c98419da7ad4fbeebb6635.woff2") format("woff2"),
+       url("https://fonts.shopifycdn.com/montserrat/montserrat_n5.adf9b4bd8b0e4f55a0b203cdd84512667e0d5e4d.woff") format("woff");
+}
+@font-face {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://fonts.shopifycdn.com/montserrat/montserrat_n6.1326b3e84230700ef15b3a29fb520639977513e0.woff2") format("woff2"),
+       url("https://fonts.shopifycdn.com/montserrat/montserrat_n6.652f051080eb14192330daceed8cd53dfdc5ead9.woff") format("woff");
+}
+@font-face {
+  font-family: Montserrat;
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://fonts.shopifycdn.com/montserrat/montserrat_n8.853056e398b4dadf6838423edb7abaa02f651554.woff2") format("woff2"),
+       url("https://fonts.shopifycdn.com/montserrat/montserrat_n8.9201aba6104751e1b3e48577a5a739fc14862200.woff") format("woff");
+}
+
+@font-face {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://fonts.shopifycdn.com/montserrat/montserrat_n7.3c434e22befd5c18a6b4afadb1e3d77c128c7939.woff2") format("woff2"),
+       url("https://fonts.shopifycdn.com/montserrat/montserrat_n7.5d9fa6e2cae713c8fb539a9876489d86207fe957.woff") format("woff");
+}
+@font-face {
+  font-family: Heading Light;
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://fonts.shopifycdn.com/montserrat/montserrat_n3.29e699231893fd243e1620595067294bb067ba2a.woff2") format("woff2"),
+       url("https://fonts.shopifycdn.com/montserrat/montserrat_n3.64ed56f012a53c08a49d49bd7e0c8d2f46119150.woff") format("woff");
+}
+
+@font-face {
+  font-family: Montserrat;
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+  src: url("https://fonts.shopifycdn.com/montserrat/montserrat_i8.b5b703476aa25307888d32fbbb26f33913f79842.woff2") format("woff2"),
+       url("https://fonts.shopifycdn.com/montserrat/montserrat_i8.1037a8c7c9042232c15d221799b18df65709cdd0.woff") format("woff");
+}
+:root {
+    --font-body: Montserrat, sans-serif;
+    --font-heading: Montserrat, sans-serif;
+    --font-heading-weight: 700;
+    --radius-button: 9999px;
+    --radius-card: 0.5rem;
+    --radius-input: 0.5rem;
+    --color-surface: #0D0D0D;
+
+    --color-on-surface: #FFFFFF;
+
+    --color-surface-secondary: #1C1B1B;
+
+    --color-accent: #F65802;
+
+    --color-interactive: #F65802;
+    --color-interactive-text: #0D0D0D;
+    --color-button-primary: var(--color-interactive);
+    --color-button-primary-text: var(--color-interactive-text);
+    --color-button-outline-border: var(--color-interactive);
+    --color-button-outline-text: var(--color-interactive);
+  }@layer theme, base, components, utilities;
+  @layer base {
+    h1, h2, h3, h4, h5, h6, .font-heading { font-weight: var(--font-heading-weight); }
+  }.about-glow { background: radial-gradient(55% 45% at 50% 48%, rgb(246 88 2 / 0.22), transparent 70%), radial-gradient(30% 25% at 85% 20%, rgb(255 201 163 / 0.08), transparent 70%); }
+  .about-grid { background-image: linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: radial-gradient(75% 60% at 50% 35%, #000 20%, transparent 85%); mask-image: radial-gradient(75% 60% at 50% 35%, #000 20%, transparent 85%); }
+  .about-sig { color: #fff; }
+  .about-sig text { font-family: 'Mrs Saint Delafield', cursive; }.header-social { display: grid; flex-shrink: 0; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 9999px; border: 1px solid rgb(255 255 255 / 0.2); background: rgb(255 255 255 / 0.06); color: #fff; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: translate .3s cubic-bezier(0.22,1,0.36,1), background-color .3s, color .3s, border-color .3s; align-self: center; }
+  .header-social svg { display: block; fill: currentColor; }
+  .header-social:hover { translate: 0 -2px; background: #fff; border-color: #fff; color: #0D0D0D; }
+  .header-social:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  @media (min-width: 640px) { .header-social { display: grid; width: 2.75rem; height: 2.75rem; } }
+  /* Mobile nav: keep the drawer out of a display:none parent, hide only the desktop capsule. */
+  @media (max-width: 47.99rem) {
+    [data-header-nav-slot] { position: absolute; width: 0; height: 0; overflow: hidden; }
+    [data-header-nav-slot] > nav { display: none; }
+  }
+  /* Experience timeline: cursor spotlight on cards, lit rail nodes, card border warms on hover. */
+  .exp-card { transition: border-color .5s cubic-bezier(0.22,1,0.36,1); }
+  .exp-card:hover { border-color: rgb(246 88 2 / 0.35); }
+  .exp-spot { opacity: 0; transition: opacity .5s; background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgb(246 88 2 / 0.14), transparent 60%); }
+  .exp-card:hover .exp-spot { opacity: 1; }
+  .exp-node { transition: box-shadow .6s, border-color .6s; }
+  .exp-node.is-lit { border-color: rgb(246 88 2 / 0.7); box-shadow: 0 0 0 6px rgb(246 88 2 / 0.12), 0 0 24px rgb(246 88 2 / 0.55); }
+  .exp-fill { transform: scaleY(0); }
+  s-scroll-motion:not(.is-animated) .exp-fill { transform: scaleY(1); }
+  /* Services index: rows dim except the hovered one, title slides and warms, arrow fills orange. */
+  .svc-row, .svc-title, .svc-arrow { transition: opacity .5s cubic-bezier(0.22,1,0.36,1), color .4s, translate .6s cubic-bezier(0.22,1,0.36,1), background-color .4s, border-color .4s, rotate .6s cubic-bezier(0.22,1,0.36,1); }
+  @media (hover: hover) {
+    .svc-list:has(.svc-row:hover) .svc-row:not(:hover) { opacity: 0.3; }
+    .svc-row:hover .svc-title { color: var(--color-accent); translate: 1.25rem 0; }
+    .svc-row:hover .svc-arrow { background: var(--color-accent); border-color: var(--color-accent); color: #0D0D0D; rotate: 45deg; }
+  }
+  .svc-preview { opacity: 0; visibility: hidden; }
+  .svc-media { opacity: 0; }
+  .svc-media:first-child { opacity: 1; }
+  s-scroll-motion:not(.is-animated) .svc-preview { display: none; }
+  /* Process steps: outlined numbers that fill orange, warm border, glow and filled icon on the active step. */
+  .proc-step { transition: border-color .6s cubic-bezier(0.22,1,0.36,1); }
+  .proc-num { color: transparent; -webkit-text-stroke: 1px rgb(255 255 255 / 0.35); transition: color .6s, -webkit-text-stroke-color .6s; }
+  .proc-icon { transition: background-color .5s, border-color .5s, color .5s; }
+  .proc-glow { opacity: 0; background: radial-gradient(circle, rgb(246 88 2 / 0.3), transparent 70%); filter: blur(20px); transition: opacity .6s; }
+  .proc-step.is-active, .proc-step:hover { border-color: rgb(246 88 2 / 0.4); }
+  .proc-step.is-active .proc-num, .proc-step:hover .proc-num { color: var(--color-accent); -webkit-text-stroke-color: var(--color-accent); }
+  .proc-step.is-active .proc-icon { background: var(--color-accent); border-color: var(--color-accent); color: #0D0D0D; }
+  .proc-step.is-active .proc-glow { opacity: 1; }
+  .proc-bar { transform: scaleX(0.25); }
+  /* Results bento: border warms and the image eases in on hover. */
+  .res-card { transition: border-color .6s cubic-bezier(0.22,1,0.36,1); }
+  .res-card:hover { border-color: rgb(246 88 2 / 0.4); }
+  .res-img img { transition: scale 1.2s cubic-bezier(0.22,1,0.36,1); }
+  .res-card:hover .res-img img { scale: 1.05; }
+  #main-content .res-card-title { font-size: 1rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+  /* Collaboration cards: 1px gradient frame; the featured card's frame carries a rotating orange beam. */
+  @property --collab-angle { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+  .collab-card { background: rgb(255 255 255 / 0.1); transition: background-color .5s; }
+  .collab-card:hover { background: rgb(255 255 255 / 0.18); }
+  .collab-card--featured { background: conic-gradient(from var(--collab-angle), rgb(246 88 2 / 0.15) 0deg, #F65802 60deg, #FFC9A3 90deg, rgb(246 88 2 / 0.15) 140deg, rgb(246 88 2 / 0.15) 360deg); animation: collab-beam 6s linear infinite; }
+  .collab-card--featured:hover { background: conic-gradient(from var(--collab-angle), rgb(246 88 2 / 0.3) 0deg, #F65802 60deg, #FFC9A3 90deg, rgb(246 88 2 / 0.3) 140deg, rgb(246 88 2 / 0.3) 360deg); }
+  @keyframes collab-beam { to { --collab-angle: 360deg; } }
+  @media (prefers-reduced-motion:reduce) and (min-width:100000px) { .collab-card--featured { animation: none; } }
+  .collab-spot { opacity: 0; transition: opacity .5s; background: radial-gradient(460px circle at var(--mx, 50%) var(--my, 0%), rgb(246 88 2 / 0.12), transparent 60%); }
+  .collab-card:hover .collab-spot { opacity: 1; }
+  /* Contact: soft bottom glow that fades out before every edge, gradient form frame, row and pill hovers. */
+  .contact-glow { background: radial-gradient(60% 55% at 70% 75%, rgb(246 88 2 / 0.22), transparent 70%), radial-gradient(35% 30% at 15% 20%, rgb(255 201 163 / 0.06), transparent 70%); }
+  .contact-frame { background: linear-gradient(160deg, rgb(246 88 2 / 0.55), rgb(255 255 255 / 0.08) 40%, rgb(255 255 255 / 0.06) 70%, rgb(246 88 2 / 0.35)); }
+  .contact-value, .contact-arrow, .contact-pill { transition: color .4s, translate .6s cubic-bezier(0.22,1,0.36,1), background-color .4s, border-color .4s, rotate .6s cubic-bezier(0.22,1,0.36,1); }
+  .contact-row:hover .contact-value { color: var(--color-accent); translate: .5rem 0; }
+  .contact-row:hover .contact-arrow { background: var(--color-accent); border-color: var(--color-accent); color: #0D0D0D; rotate: 45deg; }
+  .contact-pill:hover { background: #fff; border-color: #fff; color: #0D0D0D; }
+  /* Footer: signature script face, giant outlined wordmark that warms to orange on hover. */
+  .footer-sig text { font-family: 'Mrs Saint Delafield', cursive; }
+  .footer-wordmark { color: transparent; -webkit-text-stroke: 1px rgb(255 255 255 / 0.22); margin-block-start: 2.5rem; }
+  .footer-wordmark > span { transition: color .6s cubic-bezier(0.22,1,0.36,1), -webkit-text-stroke-color .6s; }
+  .footer-wordmark > span:hover { color: var(--color-accent); -webkit-text-stroke-color: var(--color-accent); }
+  .footer-glow { background: radial-gradient(60% 70% at 50% 100%, rgb(246 88 2 / 0.16), transparent 70%); }
+  .footer-link { transition: color .3s, translate .5s cubic-bezier(0.22,1,0.36,1); }
+  .footer-link:hover { color: var(--color-accent); translate: .25rem 0; }
+  .footer-link-arrow { opacity: .45; transition: opacity .3s, rotate .5s cubic-bezier(0.22,1,0.36,1); }
+  .footer-link:hover .footer-link-arrow { opacity: 1; rotate: 45deg; }
+  /* Floating dock: right side, stacked round buttons. Hire me blinks with two orange pulse rings and a
+     green dot; Back to top fades in after scroll with a progress ring. Tooltips slide out on hover. */
+  .dock { position: fixed; inset-inline-end: 1.25rem; bottom: 1.5rem; z-index: 40; display: flex; flex-direction: column; align-items: center; gap: 1.75rem; }
+  .dock-btn { position: relative; display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 9999px; text-decoration: none; transition: background-color .3s, border-color .3s, opacity .4s, visibility .4s, translate .5s cubic-bezier(0.22,1,0.36,1); }
+  .dock-btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+  .dock-icon { position: relative; width: 1.35rem; height: 1.35rem; }
+  .dock-hire { background: #F65802; color: #0D0D0D; box-shadow: 0 10px 30px -8px rgb(246 88 2 / .7); animation: dock-glow 2s ease-in-out infinite; }
+  .dock-hire:hover { background: #FF6A1A; }
+  .dock-ping { position: absolute; inset: 0; border-radius: inherit; border: 2px solid #F65802; animation: dock-ping 2s cubic-bezier(0,0,.2,1) infinite; pointer-events: none; }
+  .dock-ping--late { animation-delay: 1s; }
+  .dock-dot { position: absolute; top: .15rem; inset-inline-end: .15rem; width: .7rem; height: .7rem; border-radius: 9999px; background: #4ade80; border: 2px solid #0D0D0D; animation: dock-blink 1.2s steps(2, jump-none) infinite; }
+  .dock-top { background: rgb(28 27 27 / .75); color: #fff; border: 1px solid rgb(255 255 255 / .12); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); opacity: 0; visibility: hidden; translate: 0 .75rem; }
+  .dock.is-scrolled .dock-top { opacity: 1; visibility: visible; translate: 0 0; }
+  .dock-top:hover { border-color: rgb(255 255 255 / .3); background: rgb(40 39 39 / .9); }
+  .dock-ring { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); rotate: -90deg; pointer-events: none; }
+  .dock-ring circle { fill: none; stroke-width: 2; }
+  .dock-ring-track { stroke: transparent; }
+  .dock-ring-fill { stroke: #F65802; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; transition: stroke-dashoffset .15s linear; }
+  .dock-tip { position: absolute; inset-inline-end: calc(100% + .75rem); top: 50%; translate: .5rem -50%; white-space: nowrap; padding: .4rem .75rem; border-radius: 9999px; background: #fff; color: #0D0D0D; font-size: 13px; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .3s, translate .4s cubic-bezier(0.22,1,0.36,1); }
+  .dock-btn:hover .dock-tip, .dock-btn:focus-visible .dock-tip { opacity: 1; translate: 0 -50%; }
+  @keyframes dock-ping { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.4); opacity: 0; } }
+  @keyframes dock-glow { 0%, 100% { box-shadow: 0 10px 30px -8px rgb(246 88 2 / .7); } 50% { box-shadow: 0 10px 40px -2px rgb(246 88 2 / 1); } }
+  @keyframes dock-blink { 0%, 100% { opacity: 1; } 50% { opacity: .2; } }
+  .dock { transition: opacity .4s, visibility .4s, translate .5s cubic-bezier(0.22,1,0.36,1); }
+  .dock.is-footer { opacity: 0; visibility: hidden; translate: 0 1rem; }
+  /* Phones: smaller, tucked to the corner, and the whole dock waits until the visitor scrolls past the hero. */
+  @media (max-width: 47.99rem) { .dock { inset-inline-end: .75rem; bottom: .875rem; gap: 1.125rem; } .dock-btn { width: 2.625rem; height: 2.625rem; } .dock-icon { width: 1.15rem; height: 1.15rem; } .dock-tip { display: none; } .dock:not(.is-scrolled) { opacity: 0; visibility: hidden; translate: 0 1rem; } }
+  @media (prefers-reduced-motion:reduce) and (min-width:100000px) { .dock-hire, .dock-ping, .dock-dot { animation: none; } .dock-ping { display: none; } }
+  /* Contact page (.cp-*): glows, faint grid, glass cards, chips, inputs. */
+  #main-content .cp-heading { font-size: clamp(2.75rem, 7vw, 5.5rem); font-weight: 700; line-height: 1; letter-spacing: -0.045em; }
+  .cp-glow { background: radial-gradient(45% 40% at 85% 10%, rgb(246 88 2 / 0.18), transparent 70%), radial-gradient(40% 35% at 70% 85%, rgb(246 88 2 / 0.12), transparent 70%), radial-gradient(30% 30% at 5% 30%, rgb(255 201 163 / 0.05), transparent 70%); }
+  .cp-grid { background-image: linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px); background-size: 64px 64px; mask-image: radial-gradient(70% 55% at 50% 0%, #000, transparent 75%); -webkit-mask-image: radial-gradient(70% 55% at 50% 0%, #000, transparent 75%); }
+  .cp-glass { background: rgb(255 255 255 / 0.03); border: 1px solid rgb(255 255 255 / 0.1); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .cp-card { background: rgb(255 255 255 / 0.03); border: 1px solid rgb(255 255 255 / 0.1); transition: border-color .4s, background-color .4s; }
+  .cp-card:hover { border-color: rgb(246 88 2 / 0.5); background: rgb(246 88 2 / 0.06); }
+  .cp-tile { background: #F65802; color: #0D0D0D; box-shadow: 0 12px 28px -10px rgb(246 88 2 / 0.8); }
+  .cp-value, .cp-arrow, .cp-pill, .cp-chip { transition: color .4s, translate .6s cubic-bezier(0.22,1,0.36,1), background-color .4s, border-color .4s, rotate .6s cubic-bezier(0.22,1,0.36,1); }
+  .cp-card:hover .cp-value { color: var(--color-accent); translate: .25rem 0; }
+  .cp-card:hover .cp-arrow { background: var(--color-accent); border-color: var(--color-accent); color: #0D0D0D; rotate: 45deg; }
+  .cp-pill { border-color: rgb(255 255 255 / 0.12); }
+  .cp-pill:hover { background: #fff; border-color: #fff; color: #0D0D0D; }
+  .cp-step-num { background: #1C1B1B; border: 1px solid rgb(246 88 2 / 0.5); color: var(--color-accent); }
+  .cp-chip { border-color: rgb(255 255 255 / 0.12); background: rgb(255 255 255 / 0.03); }
+  .cp-chip:hover { border-color: rgb(255 255 255 / 0.3); color: #fff; }
+  .cp-chip:has(input:checked) { background: var(--color-accent); border-color: var(--color-accent); color: #0D0D0D; }
+  .cp-chip:has(input:focus-visible) { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+  #main-content .cp-input { width: 100%; height: 3rem; border-radius: .875rem; border: 1px solid rgb(255 255 255 / 0.1); background: rgb(255 255 255 / 0.04); padding: 0 1rem; color: #fff; font-size: 15px; transition: border-color .3s, background-color .3s, box-shadow .3s; }
+  #main-content .cp-input::placeholder { color: rgb(255 255 255 / 0.35); }
+  #main-content .cp-input:hover { border-color: rgb(255 255 255 / 0.2); }
+  #main-content .cp-input:focus { outline: none; border-color: var(--color-accent); background: rgb(246 88 2 / 0.05); box-shadow: 0 0 0 4px rgb(246 88 2 / 0.12); }
+  #main-content .cp-input[aria-invalid="true"] { border-color: rgb(239 68 68 / 0.7); }
+  #main-content .cp-textarea { height: auto; min-height: 9rem; padding: .875rem 1rem; resize: vertical; }
+  #main-content .cp-form-title { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+  /* Strengths marquee: crossed bands. Rotation uses the rotate property so GSAP's x transform never clashes. */
+  .str-section { isolation: isolate; }
+  .str-band { position: relative; width: 112%; margin-inline-start: -6%; overflow: hidden; padding-block: 1.125rem; }
+  .str-band--orange { background: linear-gradient(90deg, #F65802, #FF7A2E 50%, #F65802); color: #0D0D0D; rotate: -2deg; z-index: 2; box-shadow: 0 24px 60px -20px rgb(246 88 2 / 0.6); }
+  .str-band--dark { background: rgb(28 27 27 / 0.92); color: #fff; rotate: 1deg; margin-block-start: .875rem; border-block: 1px solid rgb(255 255 255 / 0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); z-index: 1; }
+  .str-track { display: flex; width: max-content; animation: str-left 32s linear infinite; }
+  .str-track[data-str-track="right"] { animation-name: str-right; animation-duration: 36s; }
+  .str-list { display: flex; flex-shrink: 0; align-items: center; gap: 2.5rem; margin: 0; padding: 0 2.5rem 0 0; list-style: none; }
+  .str-item { display: inline-flex; align-items: center; gap: 2.5rem; white-space: nowrap; font-size: clamp(1.25rem, 2.6vw, 2rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+  .str-spark { width: 1.1rem; height: 1.1rem; flex-shrink: 0; }
+  .str-band--orange .str-spark { color: #0D0D0D; }
+  .str-band--dark .str-spark { color: var(--color-accent); }
+  .str-band--dark .str-item span { color: transparent; -webkit-text-stroke: 1px rgb(255 255 255 / 0.85); }
+  @keyframes str-left { to { transform: translateX(-50%); } }
+  @keyframes str-right { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  @media (max-width: 47.99rem) { .str-band { padding-block: .875rem; } .str-list, .str-item { gap: 1.5rem; } .str-list { padding-inline-end: 1.5rem; } .str-spark { width: .85rem; height: .85rem; } .str-band--dark { margin-block-start: .5rem; } }
+  @media (prefers-reduced-motion:reduce) and (min-width:100000px) { .str-track { animation: none; } }
+  /* Narrow phones: Resume shows its icon only so logo, LinkedIn, Behance, Resume and menu fit one row. */
+  @media (max-width: 400px) { .header-resume-label { display: none !important; } }:is(#main-content, footer) :is(h1, h2, h3, h4, h5, h6) { font-family: var(--font-heading); text-transform: none; text-wrap: balance; }
+  :is(#main-content, footer) h1 { font-size: clamp(2.5rem, 1.6rem + 3.2vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700; }
+  :is(#main-content, footer) h2 { font-size: clamp(2.25rem, 1.5rem + 2.6vw, 3.5rem); line-height: 1.08; letter-spacing: -0.025em; font-weight: 700; }
+  :is(#main-content, footer) h3 { font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); line-height: 1.25; letter-spacing: -0.015em; font-weight: 600; }
+  :is(#main-content, footer) h4 { font-size: 1.125rem; line-height: 1.35; font-weight: 600; }
+  :is(#main-content, footer) h5 { font-size: 1rem; line-height: 1.4; font-weight: 600; }
+  :is(#main-content, footer) h6 { font-size: 0.875rem; line-height: 1.4; font-weight: 600; }.hero-wordmark span:has(> span) { overflow: visible !important; overflow-y: clip !important; overflow-clip-margin: 0.1em; }
+  .hero-wordmark span span { padding-inline: 0.1em; margin-inline: -0.1em; }
+</style>
+<script src="js/gsap.min.js" defer></script>
+<script src="js/gsap-scrolltrigger.min.js" defer></script>
+<script src="js/lenis.min.js" defer></script>
+</head>
+<body class="flex flex-col min-h-svh bg-surface text-on-surface font-body antialiased">
+    
+<a href="contact.html#main-content" class="sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:z-50 focus-visible:px-4 focus-visible:py-2 focus-visible:bg-interactive focus-visible:text-interactive-text focus-visible:rounded focus-visible:inset-bs-[max(1rem,var(--safe-area-inset-top))] focus-visible:inset-s-[max(1rem,var(--safe-area-inset-inline-start))]">
+  Skip to content
+</a>
+
+<header class="sticky top-0 z-50 px-margin pt-4 pb-4">
+  
+      <s-site-header class="group/header block transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] data-[hidden]:-translate-y-[140%]">
+      <div class="relative mx-auto grid h-16 w-full max-w-page grid-cols-[1fr_auto] items-center gap-4 rounded-full border border-transparent ps-4 pe-2 text-white transition-[background-color,border-color,box-shadow,height] duration-500 md:grid-cols-[1fr_auto_1fr] md:ps-6 group-data-[scrolled]/header:h-14 group-data-[scrolled]/header:border-white/10 group-data-[scrolled]/header:bg-black/55 group-data-[scrolled]/header:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.8)] group-data-[scrolled]/header:backdrop-blur-xl" data-header-nav-group=""><div class="flex min-w-0 items-center" data-header-item="">
+          <a href="index.html" class="inline-flex items-center rounded-sm text-white no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" aria-label="Nithi" data-sig-link="">
+            <svg class="h-10 w-auto overflow-visible sm:h-12" viewBox="0 0 190 64" aria-hidden="true">
+              <text x="4" y="42" font-family="'Mrs Saint Delafield', cursive" font-size="50" fill="currentColor" stroke="currentColor" stroke-width="0.6" data-sig-text="">Nithish</text>
+              <path d="M10 54 C 52 61, 118 60, 160 47 C 176 42, 184 34, 178 30" fill="none" stroke="var(--color-accent)" stroke-width="2.2" stroke-linecap="round" pathLength="1" data-sig-hook=""></path>
+            </svg>
+          </a>
+        </div><div class="max-md:absolute max-md:size-0 max-md:overflow-hidden md:block" data-header-item="" data-header-nav-slot="">
+          <nav aria-label="Main navigation" class="max-md:hidden flex items-center gap-1 rounded-full border border-white/10 bg-white/[0.04] p-1 backdrop-blur-md [&amp;_a]:rounded-full [&amp;_a]:px-4 [&amp;_a]:py-2 [&amp;_a]:text-[13px] [&amp;_a]:font-medium [&amp;_a]:whitespace-nowrap [&amp;_a]:text-on-surface-secondary! [&amp;_a]:transition-colors [&amp;_a]:duration-300 [&amp;_a:hover]:bg-white/10 [&amp;_a:hover]:text-white! [&amp;_a:hover]:opacity-100! [&amp;_a[aria-current]]:bg-white/10 [&amp;_a[aria-current]]:text-white!" data-desktop-nav="">
+  
+<ul role="list" class="contents">
+  
+    
+      <li role="listitem" class="contents">
+        <a href="index.html" class="font-body text-sm text-pretty shrink-0 no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm whitespace-nowrap">
+          Home
+        </a>
+      </li>
+    
+  
+    
+      <li role="listitem" class="contents">
+        <a href="index.html#work" class="font-body text-sm text-pretty shrink-0 no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm whitespace-nowrap">
+          Work
+        </a>
+      </li>
+    
+  
+    
+      <li role="listitem" class="contents">
+        <a href="index.html#about" class="font-body text-sm text-pretty shrink-0 no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm whitespace-nowrap">
+          About
+        </a>
+      </li>
+    
+  
+    
+      <li role="listitem" class="contents">
+        <a href="contact.html" class="font-body text-sm text-pretty shrink-0 no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm whitespace-nowrap" aria-current="page">
+          Contact
+        </a>
+      </li>
+    
+  
+  </ul>
+</nav>
+
+
+
+
+<s-dialog close-on-navigate="">
+<dialog id="mobile-nav-drawer" class="overlay-panel [--panel-closed-transform:translateX(-100%)] rtl:[--panel-closed-transform:translateX(100%)] [:where(&amp;)]:fixed [:where(&amp;)]:inset-y-0 [:where(&amp;)]:inset-s-0 [:where(&amp;)]:inset-e-auto [:where(&amp;)]:w-screen [:where(&amp;)]:h-full [:where(&amp;)]:pt-(--safe-area-inset-top) [:where(&amp;)]:pb-(--safe-area-inset-bottom) [:where(&amp;)]:ps-(--safe-area-inset-inline-start) [:where(&amp;)]:pe-0 min-[480px]:[:where(&amp;)]:w-drawer-width text-on-surface" aria-labelledby="mobile-nav-title">
+  <div class="flex flex-col h-full"><div class="relative flex items-center shrink-0 px-4 py-1 min-h-[52px]">
+    <button type="button" id="mobile-nav-back" commandfor="mobile-nav" command="--pop" class="hidden items-center gap-1 text-sm text-on-surface hover:opacity-70 motion-safe:transition motion-safe:active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm ps-1 pe-2 py-2" aria-label="Back">
+      <span class="inline-flex items-center justify-center shrink-0 size-4 rtl:-scale-x-100" aria-hidden="true"><svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6.5 11L1.5 6L6.5 1" stroke="currentColor" stroke-width="var(--icon-stroke-width)" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</span>
+    </button><span class="hidden absolute left-1/2 -translate-x-1/2 text-sm font-medium text-on-surface pointer-events-none" id="mobile-nav-title" aria-live="polite">Mobile navigation</span>
+    <button type="button" class="inline-flex items-center justify-center gap-2 font-medium motion-safe:transition-[color,background-color,border-color,opacity,transform] motion-safe:active:scale-[0.97] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent button-ghost ms-auto size-touch-target rounded hover:bg-transparent hover:opacity-70" commandfor="mobile-nav-drawer" command="close" aria-label="Close"><span class="inline-flex items-center justify-center shrink-0 size-5" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-full">
+  <path d="M18 6L6 18M6 6l12 12"></path>
+</svg>
+</span></button>
+
+  </div>
+<div class="flex-1 overflow-y-auto p-4">
+      <s-mobile-nav id="mobile-nav" class="block relative h-full overflow-hidden">
+    <div id="mobile-nav-panel-root" class="absolute inset-0 overflow-y-auto motion-safe:transition-transform motion-safe:duration-280 motion-safe:ease-ui transform-[translateX(0)]">
+      <nav aria-label="Mobile navigation">
+        <ul role="list" class="m-0 flex list-none flex-col space-y-0 p-0">
+          
+            <li class="m-0">
+              
+                <a href="index.html" class="flex items-center py-3 text-xl font-normal no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm">
+                  Home
+                </a>
+              
+            </li>
+          
+            <li class="m-0">
+              
+                <a href="index.html#work" class="flex items-center py-3 text-xl font-normal no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm">
+                  Work
+                </a>
+              
+            </li>
+          
+            <li class="m-0">
+              
+                <a href="index.html#about" class="flex items-center py-3 text-xl font-normal no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm">
+                  About
+                </a>
+              
+            </li>
+          
+            <li class="m-0">
+              
+                <a href="contact.html" class="flex items-center py-3 text-xl font-normal no-underline text-on-surface hover:opacity-70 motion-safe:transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm" aria-current="page">
+                  Contact
+                </a>
+              
+            </li>
+          
+        </ul>
+      </nav>
+
+      
+    </div>
+
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </s-mobile-nav>
+    </div></div>
+</dialog>
+</s-dialog>
+
+
+
+
+
+
+
+        </div>
+
+        <div class="flex items-center justify-end gap-1.5 sm:gap-2 lg:gap-3"><div class="hidden h-10 items-center rounded-full border border-white/10 bg-white/[0.04] px-0.5 backdrop-blur-md sm:h-11" data-header-item=""><button type="button" class="inline-flex items-center justify-center gap-2 font-medium motion-safe:transition-[color,background-color,border-color,opacity,transform] motion-safe:active:scale-[0.97] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent button-ghost size-9 rounded-full text-on-surface-secondary hover:bg-white/10 hover:text-white hover:opacity-100 sm:size-10 max-sm:hidden" commandfor="predictive-search" command="show-modal" aria-label="Search"><span class="inline-flex items-center justify-center shrink-0 size-[18px]" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="4.75" stroke="currentColor" stroke-width="var(--icon-stroke-width)"></circle><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="var(--icon-stroke-width)" d="m12.5 12.5 3.25 3.25"></path></svg>
+</span></button>
+
+            
+
+
+            
+<?start name="cart-count"?>
+<button type="button" class="inline-flex items-center justify-center gap-2 font-medium motion-safe:transition-[color,background-color,border-color,opacity,transform] motion-safe:active:scale-[0.97] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent button-ghost size-9 rounded-full text-on-surface-secondary hover:bg-white/10 hover:text-white hover:opacity-100 sm:size-10" commandfor="cart-drawer" command="show-modal" id="header-cart-trigger" aria-label="Cart (0 items)"><span class="relative inline-flex items-center justify-center shrink-0 size-[18px]" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="var(--icon-stroke-width)" d="M3.392 6.875h13.216v8.016c0 .567-.224 1.112-.624 1.513-.4.402-.941.627-1.506.627H5.522a2.13 2.13 0 0 1-1.506-.627 2.15 2.15 0 0 1-.624-1.513zM8.818 2.969h2.333c.618 0 1.211.247 1.649.686a2.35 2.35 0 0 1 .683 1.658v1.562H6.486V5.313c0-.622.246-1.218.683-1.658a2.33 2.33 0 0 1 1.65-.686"></path></svg>
+</span></button>
+              <span aria-live="polite" aria-atomic="true" class="sr-only">
+                0 items in cart
+              </span>
+            <?end ?>
+          </div><a href="https://www.linkedin.com/in/nithish-kumar-b821a824a/" target="_blank" rel="noopener" aria-label="Nithish on LinkedIn" class="header-social" data-header-item="">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z"></path></svg>
+          </a>
+          <a href="https://www.behance.net/nithishkumar50" target="_blank" rel="noopener" aria-label="Nithish on Behance" class="header-social" data-header-item="">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"></path></svg>
+          </a><a href="https://cdn.shopify.com/s/files/1/0873/2809/6500/files/Nithish-Kumar-UIUX-Resume-4yrs.pdf?v=1797059521" target="_blank" rel="noopener" aria-label="Download my resume (PDF)" class="group/resume inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full border border-white/20 bg-white/[0.06] px-3.5 text-white no-underline backdrop-blur-md transition-colors duration-300 hover:border-white/20 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:h-11 lg:px-4" data-header-item="">
+            <svg class="size-4 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/resume:translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v8m0 0L4.75 7.25M8 10.5l3.25-3.25M3 13.5h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            <span class="font-body text-sm text-pretty header-resume-label inline whitespace-nowrap text-[13px] font-medium text-white! md:hidden lg:inline lg:text-sm">Resume</span>
+          </a><a href="contact.html" class="group/cta hidden h-11 shrink-0 items-center gap-3 whitespace-nowrap rounded-full bg-white ps-5 pe-1.5 text-black no-underline transition-colors duration-300 hover:bg-[#FFC9A3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:inline-flex" data-header-item="">
+            <span class="block h-[1.5em] overflow-hidden text-sm font-semibold leading-[1.5em]">
+              <span class="font-body text-sm text-pretty block whitespace-nowrap font-semibold leading-[1.5em]! text-black! [text-shadow:0_1.5em_0_currentColor] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/cta:-translate-y-[1.5em]">Let's talk</span>
+            </span>
+            <span class="grid size-8 place-items-center rounded-full bg-accent text-white transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/cta:rotate-45" aria-hidden="true">
+              <svg class="size-3.5" viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </span>
+          </a>
+
+          <div class="md:hidden"><button type="button" class="inline-flex items-center justify-center gap-2 font-medium motion-safe:transition-[color,background-color,border-color,opacity,transform] motion-safe:active:scale-[0.97] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent button-ghost ms-1 size-10 rounded-full border border-white/10 bg-white/5 text-white hover:bg-white/10 hover:opacity-100" commandfor="mobile-nav-drawer" command="show-modal" aria-label="Menu"><span class="inline-flex items-center justify-center shrink-0 size-[18px]" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M1 3.5H13" stroke="currentColor" stroke-width="var(--icon-stroke-width)" stroke-linecap="round"></path>
+  <path d="M1 10.5H13" stroke="currentColor" stroke-width="var(--icon-stroke-width)" stroke-linecap="round"></path>
+</svg>
+</span></button>
+          </div>
+        </div>
+      </div>
+      </s-site-header>
+      <s-predictive-search>
+<s-dialog close-on-navigate="">
+  <dialog id="predictive-search" class="overlay-panel [--panel-closed-transform:translateY(16px)_scale(0.96)] m-auto rounded-lg w-[min(720px,90vw,calc(100vw-var(--safe-area-inset-inline)-var(--safe-area-inset-inline)))] text-on-surface" aria-label="Search">
+    <div data-dialog-body="" class="flex flex-col max-h-dialog-max-height">
+      
+<s-live-form class="block" partial="predictive-results,predictive-meta" debounce="300" data-no-url-sync="" data-updated-message="Results updated" data-error-message="An error occurred. Please try again.">
+          <form action="#" method="get">
+            <?start name="predictive-meta"?>
+              <span data-results-count="" hidden=""></span>
+            <?end ?>
+            <div class="relative flex items-center gap-1 py-3 border-b border-border shrink-0 ps-3">
+              <span class="inline-flex items-center justify-center shrink-0 size-5 text-on-surface-secondary" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="4.75" stroke="currentColor" stroke-width="var(--icon-stroke-width)"></circle><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="var(--icon-stroke-width)" d="m12.5 12.5 3.25 3.25"></path></svg>
+</span>
+              <label for="predictive-search-input" class="sr-only">Search</label>
+              <input id="predictive-search-input" type="search" name="q" role="combobox" aria-autocomplete="list" aria-controls="predictive-search-listbox" aria-expanded="false" placeholder="Search" autocomplete="off" autocorrect="off" autocapitalize="off" autofocus="" class="peer flex-1 bg-transparent text-on-surface text-base outline-none border-none placeholder:text-on-surface-secondary [&amp;::-webkit-search-cancel-button]:hidden ps-1.5"><button type="button" data-clear-search="" aria-label="Clear" class="inline-flex items-center shrink-0 min-h-6 text-sm text-on-surface-secondary hover:text-on-surface motion-safe:transition-[color,transform] motion-safe:active:scale-[0.97] cursor-pointer peer-placeholder-shown:hidden pe-2.5 me-2">Clear</button><span class="absolute inset-y-0 inset-e-[calc(2.25rem+16px)] w-px bg-border peer-placeholder-shown:hidden" aria-hidden="true"></span>
+              <button type="button" commandfor="predictive-search" command="close" class="inline-flex items-center justify-center shrink-0 size-9 rounded text-on-surface-secondary hover:text-on-surface hover:bg-surface-secondary cursor-pointer motion-safe:transition-[color,background-color,transform] motion-safe:active:scale-[0.97] me-2" aria-label="Close">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+              </button>
+            </div>
+          </form>
+        </s-live-form>
+
+        <?start name="predictive-results"?>
+          <div class="relative flex-1 min-h-0">
+            <div id="predictive-search-listbox" role="listbox" aria-label="Search results" class="h-full overflow-y-auto p-4 pb-20">
+              
+            </div></div>
+        <?end ?>
+      
+    </div>
+  </dialog>
+</s-dialog>
+</s-predictive-search>
+
+      
+      
+
+
+<s-dialog>
+<dialog id="cart-drawer" class="overlay-panel [--panel-closed-transform:translateX(100%)] rtl:[--panel-closed-transform:translateX(-100%)] [:where(&amp;)]:fixed [:where(&amp;)]:inset-y-0 [:where(&amp;)]:inset-s-auto [:where(&amp;)]:inset-e-0 [:where(&amp;)]:w-screen [:where(&amp;)]:h-full [:where(&amp;)]:pt-(--safe-area-inset-top) [:where(&amp;)]:pb-(--safe-area-inset-bottom) [:where(&amp;)]:ps-0 [:where(&amp;)]:pe-(--safe-area-inset-inline-end) min-[480px]:[:where(&amp;)]:w-drawer-width text-on-surface" aria-labelledby="cart-drawer-title">
+  <div class="flex flex-col h-full"><div class="flex items-center shrink-0 ps-4 py-2">
+          <div class="flex items-center gap-2 flex-1">
+            <h2 id="cart-drawer-title" class="text-lg font-medium text-on-surface">Cart</h2><?start name="cart-drawer-count"?>
+              
+            <?end ?>
+          </div><button type="button" class="inline-flex items-center justify-center gap-2 font-medium motion-safe:transition-[color,background-color,border-color,opacity,transform] motion-safe:active:scale-[0.97] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent button-ghost size-touch-target rounded hover:bg-transparent hover:opacity-70" commandfor="cart-drawer" command="close" autofocus="" aria-label="Close"><span class="inline-flex items-center justify-center shrink-0 size-5" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-full">
+  <path d="M18 6L6 18M6 6l12 12"></path>
+</svg>
+</span></button>
+        </div>
+<div class="flex-1 overflow-y-auto p-4">
+      <s-cart class="block" id="cart-drawer-items" data-partials="cart-drawer,cart-count,cart-drawer-count,cart-drawer-footer">
+          <?start name="cart-drawer"?>
+
+          
+            <p class="text-on-surface-secondary text-sm py-8 text-center">Your cart is empty.</p>
+          
+          <?end ?>
+        </s-cart>
+    </div><div class="shrink-0 border-t border-border p-4">
+        <?start name="cart-drawer-footer"?>
+        
+        <?end ?>
+
+      </div></div>
+</dialog>
+</s-dialog>
+
+
+
+
+
+
+    
+</header><div tabindex="-1" aria-hidden="true" id="web-pixels-manager-sandbox-container" data-shopify-privacy="exclude"></div>
+
+    <main class="flex-1" id="main-content" tabindex="-1" data-template="page">
+      <s-contact-motion class="block">
+<section class="relative isolate overflow-hidden px-margin pt-14 pb-24 md:pt-20 md:pb-32" aria-labelledby="cp-heading">
+  <div class="cp-glow pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
+  <div class="cp-grid pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
+
+  <div class="mx-auto w-full max-w-page"><div class="grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-16">
+      <div class="lg:col-span-8">
+        <span class="inline-flex h-8 items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 text-[12px] font-medium text-white/80 backdrop-blur-md" data-cp-item="">
+          <span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+          Contact
+        </span>
+        <h1 id="cp-heading" class="cp-heading mt-6 mb-0 text-white">
+          <span class="block overflow-hidden pb-[0.08em]"><span class="block" data-cp-line="">Have an idea?</span></span>
+          <span class="block overflow-hidden pb-[0.32em]"><span class="block" data-cp-line="">Let's make it <span class="relative inline-block text-accent">great<svg class="pointer-events-none absolute -bottom-[0.2em] start-0 h-[0.3em] w-full overflow-visible" viewBox="0 0 120 30" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18 C 30 26, 74 26, 104 14 C 114 10, 118 4, 112 2" stroke="var(--color-accent)" stroke-width="3.6" stroke-linecap="round" vector-effect="non-scaling-stroke" pathLength="1" data-cp-hook=""></path></svg></span><span class="text-white">.</span></span></span>
+        </h1>
+        <p class="mt-6 mb-0 max-w-xl text-base leading-relaxed text-on-surface-secondary md:text-lg" data-cp-item="">Tell me about your website, app, Shopify store or video project. I'll reply with clear next steps, a timeline and how we can work together.</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 lg:col-span-4" data-cp-item="">
+        <div class="cp-glass rounded-2xl p-5">
+          <p class="m-0 text-[12px] font-medium text-white/45">Local time</p>
+          <p class="mt-2 mb-0 text-[1.5rem] font-bold tracking-[-0.03em] text-white tabular-nums md:text-[1.75rem]" data-cp-clock="">04:09 PM</p>
+          <p class="mt-1 mb-0 text-[12px] text-white/45">Coimbatore, India · IST</p>
+        </div>
+        <div class="cp-glass rounded-2xl p-5">
+          <p class="m-0 text-[12px] font-medium text-white/45">Reply time</p>
+          <p class="mt-2 mb-0 text-[1.5rem] font-bold tracking-[-0.03em] text-accent md:text-[1.75rem]">&lt; 24 hrs</p>
+          <p class="mt-1 mb-0 text-[12px] text-white/45">Mon to Sat</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-10 md:mt-20 lg:grid-cols-12 lg:gap-12"><div class="flex flex-col gap-10 lg:col-span-5">
+        <div class="flex flex-col gap-3">
+          <a href="mailto:designbynithish@gmail.com" class="cp-card group/cp flex items-center gap-4 rounded-2xl p-4 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent md:p-5" data-cp-card="">
+            <span class="cp-tile grid size-12 shrink-0 place-items-center rounded-xl" aria-hidden="true"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></span>
+            <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+              <span class="text-[12px] text-white/45">Email</span>
+              <span class="cp-value break-words text-[15px] font-semibold text-white sm:text-base md:text-lg">designbynithish@gmail.com</span>
+            </span>
+            <span class="cp-arrow grid size-10 shrink-0 place-items-center rounded-full border border-white/15 text-white" aria-hidden="true"><svg class="size-3.5 rtl:-scale-x-100" viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <a href="tel:+918825941314" class="cp-card group/cp flex items-center gap-4 rounded-2xl p-4 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent md:p-5" data-cp-card="">
+            <span class="cp-tile grid size-12 shrink-0 place-items-center rounded-xl" aria-hidden="true"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg></span>
+            <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+              <span class="text-[12px] text-white/45">Phone</span>
+              <span class="cp-value text-[15px] font-semibold text-white sm:text-base md:text-lg">+91 88259 41314</span>
+            </span>
+            <span class="cp-arrow grid size-10 shrink-0 place-items-center rounded-full border border-white/15 text-white" aria-hidden="true"><svg class="size-3.5 rtl:-scale-x-100" viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+          <div class="mt-2 flex flex-wrap items-center gap-2" data-cp-card="">
+            <span class="me-2 inline-flex items-center gap-1.5 text-[13px] text-white/55">
+              <svg class="size-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+              Coimbatore, India
+            </span>
+            <a href="https://www.linkedin.com/in/nithish-kumar-b821a824a/" target="_blank" rel="noopener" class="cp-pill inline-flex h-9 items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white no-underline">LinkedIn ↗</a>
+            <a href="https://www.behance.net/nithishkumar50" target="_blank" rel="noopener" class="cp-pill inline-flex h-9 items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white no-underline">Behance ↗</a>
+            <a href="https://www.figma.com/design/iQXho6LEnNnSCSns7A07yS/My-Projects?node-id=0-1&amp;t=FuYeiW9yy2sIwfGz-1" target="_blank" rel="noopener" class="cp-pill inline-flex h-9 items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white no-underline">Figma ↗</a>
+          </div>
+        </div>
+
+        <div class="cp-glass rounded-[1.5rem] p-6 md:p-8" data-cp-steps="">
+          <p class="m-0 text-[1.25rem] font-semibold tracking-[-0.02em] text-white">What happens next</p>
+          <ol role="list" class="relative mt-6 mb-0 flex flex-col gap-6 p-0">
+            <span class="absolute top-2 bottom-2 start-[15px] w-px bg-white/10" aria-hidden="true"></span><li class="relative flex gap-4" data-cp-step="">
+                <span class="cp-step-num relative grid size-8 shrink-0 place-items-center rounded-full text-[12px] font-bold">01</span>
+                <span class="flex flex-col gap-1 pt-1">
+                  <span class="text-[15px] font-semibold text-white">I reply within 24 hours</span>
+                  <span class="text-[14px] leading-relaxed text-on-surface-secondary">You get a quick, personal reply with a few questions about your goals.</span>
+                </span>
+              </li><li class="relative flex gap-4" data-cp-step="">
+                <span class="cp-step-num relative grid size-8 shrink-0 place-items-center rounded-full text-[12px] font-bold">02</span>
+                <span class="flex flex-col gap-1 pt-1">
+                  <span class="text-[15px] font-semibold text-white">Short discovery call</span>
+                  <span class="text-[14px] leading-relaxed text-on-surface-secondary">A 20 minute call to understand the scope, users and timeline.</span>
+                </span>
+              </li><li class="relative flex gap-4" data-cp-step="">
+                <span class="cp-step-num relative grid size-8 shrink-0 place-items-center rounded-full text-[12px] font-bold">03</span>
+                <span class="flex flex-col gap-1 pt-1">
+                  <span class="text-[15px] font-semibold text-white">Proposal and kickoff</span>
+                  <span class="text-[14px] leading-relaxed text-on-surface-secondary">A clear plan with milestones and cost, then we start designing.</span>
+                </span>
+              </li></ol>
+        </div>
+      </div><div class="lg:col-span-7" data-cp-form="">
+        <div class="contact-frame rounded-[1.75rem] p-px">
+          <div class="rounded-[calc(1.75rem-1px)] bg-surface-secondary/95 p-6 backdrop-blur-xl md:p-10">
+            <div class="mb-8 flex flex-wrap items-center justify-between gap-3">
+              <h2 class="cp-form-title m-0 text-white">Send a message</h2>
+              <span class="inline-flex h-8 items-center gap-2 rounded-full border border-[#22c55e]/30 bg-[#22c55e]/10 px-3 text-[12px] font-medium text-[#4ade80]">
+                <span class="relative flex size-1.5" aria-hidden="true"><span class="absolute inline-flex size-full animate-ping rounded-full bg-[#4ade80] opacity-60"></span><span class="relative inline-flex size-1.5 rounded-full bg-[#4ade80]"></span></span>
+                Available for new projects
+              </span>
+            </div>
+
+            <form method="post" action="https://formsubmit.co/designbynithish@gmail.com" accept-charset="UTF-8" class="flex flex-col gap-6"><input type="hidden" name="_subject" value="New portfolio enquiry"><input type="hidden" name="_template" value="table">
+<fieldset class="m-0 border-0 p-0">
+                <legend class="mb-3 p-0 text-[13px] font-medium text-white/70">What do you need?</legend>
+                <div class="flex flex-wrap gap-2"><label class="cp-chip relative inline-flex h-10 cursor-pointer items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white/80">
+                      <input type="radio" name="contact[project_type]" value="UI/UX design" class="sr-only" checked="">
+                      UI/UX design
+                    </label><label class="cp-chip relative inline-flex h-10 cursor-pointer items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white/80">
+                      <input type="radio" name="contact[project_type]" value="Shopify store" class="sr-only">
+                      Shopify store
+                    </label><label class="cp-chip relative inline-flex h-10 cursor-pointer items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white/80">
+                      <input type="radio" name="contact[project_type]" value="Web design" class="sr-only">
+                      Web design
+                    </label><label class="cp-chip relative inline-flex h-10 cursor-pointer items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white/80">
+                      <input type="radio" name="contact[project_type]" value="Mobile app" class="sr-only">
+                      Mobile app
+                    </label><label class="cp-chip relative inline-flex h-10 cursor-pointer items-center rounded-full border border-white/12 px-4 text-[13px] font-medium text-white/80">
+                      <input type="radio" name="contact[project_type]" value="Video editing" class="sr-only">
+                      Video editing
+                    </label></div>
+              </fieldset>
+
+              <div class="grid gap-5 sm:grid-cols-2">
+                <label class="flex flex-col gap-2 text-[13px] font-medium text-white/70" for="contact-name">
+                  <span>Name<span class="ms-0.5 text-accent" aria-hidden="true">*</span></span>
+                  <input type="text" id="contact-name" name="contact[name]" class="cp-input" value="" autocomplete="name" placeholder="Your full name" required="" aria-required="true">
+                </label>
+                <label class="flex flex-col gap-2 text-[13px] font-medium text-white/70" for="contact-email">
+                  <span>Email<span class="ms-0.5 text-accent" aria-hidden="true">*</span></span>
+                  <input type="email" id="contact-email" name="contact[email]" class="cp-input" value="" autocomplete="email" autocapitalize="off" placeholder="you@company.com" required="" aria-required="true">
+                </label>
+              </div>
+              <label class="flex flex-col gap-2 text-[13px] font-medium text-white/70" for="contact-phone">
+                Phone (optional)
+                <input type="tel" id="contact-phone" name="contact[phone]" class="cp-input" value="" autocomplete="tel" placeholder="+91">
+              </label>
+              <label class="flex flex-col gap-2 text-[13px] font-medium text-white/70" for="contact-message">
+                <span>Message<span class="ms-0.5 text-accent" aria-hidden="true">*</span></span>
+                <textarea id="contact-message" name="contact[body]" rows="5" class="cp-input cp-textarea" placeholder="A few lines about your project, timeline or role" required="" aria-required="true"></textarea>
+              </label>
+
+              <button type="submit" class="group/send mt-1 inline-flex h-14 w-full items-center justify-center gap-3 rounded-full bg-accent px-7 text-[15px] font-semibold text-[#0D0D0D] transition-colors duration-300 hover:bg-[#FF6A1A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                Send message
+                <span class="grid size-8 place-items-center rounded-full bg-[#0D0D0D] text-white transition-transform duration-500 group-hover/send:rotate-45" aria-hidden="true"><svg class="size-3.5 rtl:-scale-x-100" viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+              </button>
+              <p class="m-0 text-center text-[12px] text-white/40">Your details stay private and are only used to reply to you.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+</s-contact-motion>
+
+
+
+    </main>
+
+    
+
+<div aria-live="polite" aria-atomic="true" class="sr-only" id="sr-announcer" data-added-message="Added to cart" data-removed-message="Item removed from cart" data-updated-message="Cart updated" data-update-error="Could not update cart. Please try again." data-refresh-error="Cart updated, but the display may be out of date. Refresh the page to see the latest cart."></div>
+
+<footer class="relative isolate overflow-hidden border-t border-white/10 px-margin w-full">
+  
+      <s-footer-motion class="block">
+      <div class="footer-glow pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[70%]" aria-hidden="true"></div>
+      <div class="mx-auto flex w-full max-w-page flex-col pt-20 md:pt-28">
+        <div class="grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-16" data-footer-reveal="">
+          <div class="flex flex-col gap-5 lg:col-span-6">
+            <a href="index.html" class="footer-sig inline-flex w-fit text-white no-underline" aria-label="Nithi">
+              <svg class="h-20 w-auto overflow-visible md:h-24" viewBox="0 0 190 64" aria-hidden="true">
+                <text x="4" y="42" font-size="50" fill="currentColor" stroke="currentColor" stroke-width="0.6" data-footer-sig-text="">Nithish</text>
+                <path d="M10 54 C 52 61, 118 60, 160 47 C 176 42, 184 34, 178 30" fill="none" stroke="var(--color-accent)" stroke-width="2.2" stroke-linecap="round" pathLength="1" data-footer-hook=""></path>
+              </svg>
+            </a>
+            <p class="m-0 max-w-md text-base leading-relaxed text-on-surface-secondary md:text-lg">Product and UI/UX designer crafting websites, apps and Shopify stores people enjoy using.</p>
+            <span class="inline-flex h-8 w-fit items-center gap-2 rounded-full border border-[#22c55e]/30 bg-[#22c55e]/10 px-3 text-[12px] font-medium text-[#4ade80]">
+              <span class="relative flex size-1.5" aria-hidden="true"><span class="absolute inline-flex size-full animate-ping rounded-full bg-[#4ade80] opacity-60"></span><span class="relative inline-flex size-1.5 rounded-full bg-[#4ade80]"></span></span>
+              Available for new projects
+            </span>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md md:p-8">
+              <p class="m-0 text-[1.25rem] font-semibold tracking-[-0.02em] text-white md:text-[1.5rem]">Get design notes</p>
+              <p class="mt-2 mb-6 text-[15px] leading-relaxed text-on-surface-secondary">New projects, case studies and design tips, now and then. No spam.</p>
+              <form method="post" action="https://formsubmit.co/designbynithish@gmail.com" accept-charset="UTF-8" class="m-0"><input type="hidden" name="_subject" value="New design notes subscriber"><input type="hidden" name="_template" value="table">
+                <input type="hidden" name="contact[tags]" value="newsletter"><div class="flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] p-1.5 transition-colors duration-300 focus-within:border-accent">
+                    <label class="sr-only" for="footer-newsletter-email">Email address</label>
+                    <input id="footer-newsletter-email" type="email" name="contact[email]" required="" autocomplete="email" placeholder="you@company.com" class="h-11 min-w-0 flex-1 border-0 bg-transparent ps-4 text-[15px] text-white placeholder:text-white/35 focus:outline-none">
+                    <button type="submit" class="inline-flex h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-accent px-5 text-sm font-semibold text-[#0D0D0D] transition-colors duration-300 hover:bg-[#FF6A1A] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">Subscribe<span class="rtl:-scale-x-100" aria-hidden="true">→</span></button>
+                  </div></form>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16 grid grid-cols-2 gap-x-6 gap-y-10 border-t border-white/10 pt-12 md:mt-20 md:grid-cols-4" data-footer-reveal="">
+          <div class="flex flex-col gap-4">
+            <p class="m-0 text-[12px] font-medium text-white/40">Navigate</p>
+            <a href="index.html" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Home</a>
+            <a href="index.html#work" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Work</a>
+            <a href="index.html#about" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">About</a>
+            <a href="contact.html" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Contact</a>
+          </div>
+          <div class="flex flex-col gap-4">
+            <p class="m-0 text-[12px] font-medium text-white/40">Connect</p>
+            <a href="https://www.linkedin.com/in/nithish-kumar-b821a824a/" target="_blank" rel="noopener" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">LinkedIn<svg class="footer-link-arrow size-3 rtl:-scale-x-100" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+            <a href="https://www.behance.net/nithishkumar50" target="_blank" rel="noopener" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Behance<svg class="footer-link-arrow size-3 rtl:-scale-x-100" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+            <a href="https://www.figma.com/design/iQXho6LEnNnSCSns7A07yS/My-Projects?node-id=0-1&amp;t=FuYeiW9yy2sIwfGz-1" target="_blank" rel="noopener" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Figma<svg class="footer-link-arrow size-3 rtl:-scale-x-100" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+            <a href="https://cdn.shopify.com/s/files/1/0873/2809/6500/files/Nithish-Kumar-UIUX-Resume-4yrs.pdf?v=1797059521" target="_blank" rel="noopener" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Resume<svg class="footer-link-arrow size-3 rtl:-scale-x-100" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          </div>
+          <div class="col-span-2 flex flex-col gap-4 md:col-span-1">
+            <p class="m-0 text-[12px] font-medium text-white/40">Get in touch</p>
+            <a href="mailto:designbynithish@gmail.com" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">designbynithish@gmail.com</a>
+            <a href="tel:+918825941314" class="footer-link group/fl inline-flex w-fit items-center gap-1.5 text-[15px] text-white/80 no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">+91 88259 41314</a>
+          </div>
+          <div class="flex flex-col gap-4">
+            <p class="m-0 text-[12px] font-medium text-white/40">Location</p>
+            <p class="m-0 text-[15px] leading-relaxed text-white/80">Coimbatore, India 641035</p>
+          </div>
+        </div>
+
+        <div class="mt-16 flex flex-col gap-4 border-t border-white/10 py-6 text-[13px] text-white/45 md:mt-20 md:flex-row md:items-center md:justify-between">
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <p class="m-0">© 2026 Nithish Kumar</p>
+          </div>
+          <a href="contact.html#main-content" class="footer-top group/top inline-flex h-11 w-fit items-center gap-3 rounded-full border border-white/15 bg-white/[0.04] ps-5 pe-1.5 text-sm font-medium text-white no-underline backdrop-blur-md transition-colors duration-300 hover:border-white/30 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" onclick="event.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' });">
+            Back to top
+            <span class="grid size-8 place-items-center rounded-full bg-accent text-[#0D0D0D] transition-transform duration-500 group-hover/top:-translate-y-0.5" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 14 14" fill="none"><path d="M7 12V2m0 0L2.5 6.5M7 2l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          </a>
+        </div><p class="footer-wordmark m-0 flex select-none justify-center overflow-hidden whitespace-nowrap pb-[0.06em] font-heading text-[10.5vw] font-bold leading-[1] tracking-[-0.05em] xl:text-[8.75rem]" aria-hidden="true"><span class="inline-block" data-footer-char="">N</span><span class="inline-block" data-footer-char="">i</span><span class="inline-block" data-footer-char="">t</span><span class="inline-block" data-footer-char="">h</span><span class="inline-block" data-footer-char="">i</span><span class="inline-block" data-footer-char="">s</span><span class="inline-block" data-footer-char="">h</span><span class="inline-block w-[0.25em]"></span><span class="inline-block" data-footer-char="">K</span><span class="inline-block" data-footer-char="">u</span><span class="inline-block" data-footer-char="">m</span><span class="inline-block" data-footer-char="">a</span><span class="inline-block" data-footer-char="">r</span></p>
+      </div>
+      </s-footer-motion>
+    
+</footer>
+<s-float-dock class="dock" role="complementary" aria-label="Quick actions"><a href="contact.html#main-content" class="dock-btn dock-top" aria-label="Back to top" data-dock-top="">
+        <svg class="dock-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" pathLength="1" class="dock-ring-track"></circle><circle cx="24" cy="24" r="22" pathLength="1" class="dock-ring-fill" data-dock-progress=""></circle></svg>
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        <span class="dock-tip" aria-hidden="true">Back to top</span>
+      </a>
+    </s-float-dock>
+
+    
+<s-notification position="bottom-right" duration="5000" class="fixed top-auto inset-s-auto flex-col-reverse z-50 flex gap-3 w-notification-width pointer-events-none inset-be-[max(1.5rem,var(--safe-area-inset-bottom))] inset-e-[max(1.5rem,var(--safe-area-inset-inline-end))]" data-dismiss-label="Dismiss" data-position="bottom-right"><div class="contents" data-notification-portal=""></div></s-notification>
+
+
+    
+
+
+
+
+
+
+    
+
+
+
+  
+
+
+
+<script>
+  if (!HTMLButtonElement.prototype.hasOwnProperty('commandForElement')) {
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('[commandfor]');
+      if (!btn) return;
+      const target = document.getElementById(btn.getAttribute('commandfor'));
+      if (!target) return;
+      const command = btn.getAttribute('command') || '';
+      if (command.startsWith('--')) {
+        target.dispatchEvent(
+          Object.assign(new Event('command', { bubbles: false, cancelable: true }), {
+            command,
+            source: btn,
+          })
+        );
+        return;
+      }
+      switch (command) {
+        case 'show-modal': target.showModal?.(); break;
+        case 'close': target.close?.(); break;
+        case 'show-popover':
+          target.showPopover?.();
+          btn.setAttribute('aria-expanded', 'true');
+          break;
+        case 'hide-popover':
+          target.hidePopover?.();
+          btn.setAttribute('aria-expanded', 'false');
+          break;
+      }
+      // Sync aria-expanded when popover is toggled by other means (e.g. light-dismiss)
+      if (command === 'show-popover' && typeof target.addEventListener === 'function') {
+        target.addEventListener('toggle', (evt) => {
+          btn.setAttribute('aria-expanded', evt.newState === 'open' ? 'true' : 'false');
+        }, { once: true });
+      }
+    });
+  }
+</script>
+<script src="js/s-site-header.js" defer></script>
+<script src="js/s-nav-dropdown.js" defer></script>
+<script src="js/s-dialog.js" defer></script>
+<script src="js/s-mobile-nav.js" defer></script>
+<script src="js/s-footer-motion.js" defer></script>
+<script src="js/s-float-dock.js" defer></script>
+<script src="js/s-contact-motion.js" defer></script>
+</body>
+</html>
